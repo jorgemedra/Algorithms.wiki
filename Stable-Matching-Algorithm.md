@@ -2,7 +2,7 @@ This algorithm use Arrays and List, according whith the book. In this case i pre
 
 ```
 
-Build  preferences model, using the grids for women an men
+Build  preferences model, using the grids for women and men
 
 At the begin all women and men are free
 
