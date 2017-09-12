@@ -44,7 +44,7 @@ int* frmStableMatching::stableMatching(int size, int** manPref, int** womanPref,
     int* nextOffer = new int[size];
     stack<int> singleMen;
 
-    //Create the Stack of single men and initialize the auxiliary arrais.
+    //Create the Stack of single men and initialize the auxiliary arrays.
     for(int i=size-1; i>=0; i--)
     {
         singleMen.push(i);
