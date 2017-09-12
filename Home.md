@@ -13,7 +13,7 @@ This project has the intention to show how to implement some of the most famous 
 
 ## Basics
 + [Stable Matching Algorithm](https://github.com/jorgemedra/Algorithms/wiki/Stable-Matching-Algorithm)
-+ [Priority Queue (Using Heap)](https://)
++ [Priority Queue (Using Heap)](https://github.com/jorgemedra/Algorithms/wiki/Priority-Queue-(Using-Heap))
 
 # Books
 
