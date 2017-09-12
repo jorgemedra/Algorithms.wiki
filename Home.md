@@ -1,4 +1,4 @@
-This project has the intention to show how to implement some of the most famous algorithms for computer since.
+This project has the intention to show how to implement some of the most famous algorithms for computer since. The repository will be update according with the modification that i will be done over the diferents algorithms.
 
 # Requirements
 
