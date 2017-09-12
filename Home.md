@@ -1,6 +1,3 @@
-Algorithms
-==========
-
 This project has the intention to show how to implement some of the most famous algorithms for computer since.
 
 # Requirements
@@ -9,7 +6,7 @@ This project has the intention to show how to implement some of the most famous 
 + Qt 5.7.0
 + Qt Creator 4.0.2
 
-# Algorithms
+# Algorithms Available
 
 ## Basics
 + [Stable Matching Algorithm](https://github.com/jorgemedra/Algorithms/wiki/Stable-Matching-Algorithm)
