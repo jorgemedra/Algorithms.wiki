@@ -32,6 +32,73 @@ Return the set S of engaged pairs
   2. Set the preference of each woman and man, using the grids that are available in the form. **Be careful to not repeat a man o woman in each preference list.**
   3. Once the preference lists are filled press the button *Run Algorithm*. The final match will appear into the left table.
 
+The code for the algorithm is:
+
+```c++
+int* frmStableMatching::stableMatching(int size, int** manPref, int** womanPref, stringstream& steps)
+{
+    steps << "-------------- Begin Stable Matching Algorithm--------------" << endl;
+
+    int stepCount = 0;
+    int* womanEngagement = new int[size];
+    int* nextOffer = new int[size];
+    stack<int> singleMen;
+
+    //Create the Stack of single men and initialize the auxiliary arrais.
+    for(int i=size-1; i>=0; i--)
+    {
+        singleMen.push(i);
+        nextOffer[i] = 0;
+        womanEngagement[i] = -1;
+     }
+
+    while(singleMen.size() > 0) //While there is a single man.
+    {
+        int m = singleMen.top();            //O(1): Get the inmediaty free man.
+        int wp = manPref[m][nextOffer[m]];  //O(1): Chose the next woman to offer.
+        int cm = womanEngagement[wp];            //O(1): Get the Current Man in her list of preference of current woman.
+
+        stepCount++;
+        steps << "Step: (" << stepCount << ")" << endl;
+        steps << "\tMan["<< (m + 1) << "] Offer to Woman [" << (wp + 1) << "] who is his Preference order list: " << (nextOffer[m] + 1) << endl;
+
+        singleMen.pop(); //take out the first man of stak cause he is offering.
+        nextOffer[m]++;
+
+        //Evaluate the preferences of her for both candidates.
+        int Poffer = womanPref[wp][m];
+        int Pcurrent = -1;
+
+        if(cm >=0)
+            Pcurrent = womanPref[wp][cm];
+
+        steps << "\tPreference Offer: [" << (Poffer+1) << "] VS Current Preference [" << (Pcurrent+1) << "]" << endl;
+
+        if(Pcurrent == -1 || cm ==-1 || (Poffer < Pcurrent)) //If the woman has no engagement or the offer is greate than current (from 1 to n the prefreence)
+        {
+            if(cm > -1)
+            {
+                singleMen.push(cm); //The previous engagement Man is become free of engagement.
+                steps << "\tWoman [" << (wp+1) << "] end engagement with man [" << (cm+1) << "] and become free" << endl;
+            }
+            womanEngagement[wp] = m; //Set the new engagement.
+            steps << "\tWoman [" << (wp+1) << "] now is engagement with man [" << (m+1) << "]" << endl;
+        }
+        else
+        {
+            singleMen.push(m); //The Man who offers become free again.
+            steps << "\tWoman [" << (wp+1) << "] denied offer of man [" << (m+1) << "]" << endl;
+        }
+    }
+
+    delete[] nextOffer;
+
+    steps << "--------------- End Stable Matching Algorithm ---------------" << endl;
+    return womanEngagement;
+}
+```
+
+
 
 # References
 
