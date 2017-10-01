@@ -12,6 +12,9 @@ This project has the intention to show how to implement some of the most famous 
 + [Stable Matching Algorithm](https://github.com/jorgemedra/Algorithms/wiki/Stable-Matching-Algorithm)
 + [Priority Queue (Using Heap)](https://github.com/jorgemedra/Algorithms/wiki/Priority-Queue-(Using-Heap))
 
+## Graphs
+
 # Books
++ [Breath First Search (BFS) /Depth First Search (DFS)] (https://github.com/jorgemedra/Algorithms/wiki/Stable-Matching-Algorithm) 
 
 + [Algorithm Design,  by Jon Kleinberg](https://github.com/jorgemedra/Documentation/blob/master/Algorithm%20Design%20by%20Jon%20Kleinberg%2C%20Eva%20Tardos.pdf)
