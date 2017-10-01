@@ -1,7 +1,8 @@
-# [Home](https://github.com/jorgemedra/Algorithms/wiki)
-# Basics
+# Menu
+## [Home](https://github.com/jorgemedra/Algorithms/wiki)
+## Basics
 + [Stable Matching Algorithm](https://github.com/jorgemedra/Algorithms/wiki/Stable-Matching-Algorithm)
 + [Priority Queue (Using Heap)](https://github.com/jorgemedra/Algorithms/wiki/Priority-Queue-(Using-Heap))
 
-# Graphs
+## Graphs
 + [BFS/DFS (Breath First Search /Depth First Search)](https://github.com/jorgemedra/Algorithms/wiki/BFS-DFS-(Breath-First-Search---Depth-First-Search)) 
