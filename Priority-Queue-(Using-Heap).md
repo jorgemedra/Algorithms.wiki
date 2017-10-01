@@ -23,6 +23,8 @@ This sample use a graph to show the binary balanced tree and use the methods tha
 + **heapify_up**. Fix the tree from an specific position to upper, until to root node.
 + **heapify_down**. Fix the tree from an specific position to down, until to find a leaf node.
 
+The class *Heap* use a class called *HeapItem* which must be inherited in the class that will be the final item of the Heap. This class *HeapItem* has the basic property *Key* which the heap structure require to implement the algorithm of sort and contains the position in the heap and *id* of its parent.
+
 # References
 
 + [Algorithm Design,  by Jon Kleinberg](https://www.amazon.com.mx/Algorithm-Design-Jon-Kleinberg/dp/0321295358)
