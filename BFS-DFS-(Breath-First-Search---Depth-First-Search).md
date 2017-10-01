@@ -6,7 +6,7 @@
 ## Description
 
 
-https://github.com/jorgemedra/Algorithms/blob/master/docs/imgs/gBFS_DBF.png
+![](https://github.com/jorgemedra/Algorithms/blob/master/docs/imgs/gBFS_DBF.png)
 
 # References
 
