@@ -1,4 +1,4 @@
-# Home
+# [Home](https://github.com/jorgemedra/Algorithms/wiki)
 # Basics
 + [Stable Matching Algorithm](https://github.com/jorgemedra/Algorithms/wiki/Stable-Matching-Algorithm)
 + [Priority Queue (Using Heap)](https://github.com/jorgemedra/Algorithms/wiki/Priority-Queue-(Using-Heap))
