@@ -1,9 +1,11 @@
 
-# Files
+## Files
 
 + ui_frmstablematching.h
 + frmstablematching.h
 + frmstablematching.cpp
+
+## Description
 
 This algorithm use Arrays and List, according whith the book. In this case i prefered used a Stack Structure instead of a List Structure to implement the algorithm, but it still keep the *O(1)* execution time.
 
