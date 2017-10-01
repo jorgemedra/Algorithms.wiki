@@ -36,11 +36,12 @@ End While
 Return the set S of engaged pairs
 ```
 
-
-  To use it you must:
+To use it you must:
   1. set the amount of pairs, men-women to build a model with pre-data.
   2. Set the preference of each woman and man, using the grids that are available in the form. **Be careful to not repeat a man o woman in each preference list.**
   3. Once the preference lists are filled press the button *Run Algorithm*. The final match will appear into the left table.
+
+![](https://github.com/jorgemedra/Algorithms/blob/master/docs/imgs/stablematch.png)
 
 The code for the algorithm is:
 
