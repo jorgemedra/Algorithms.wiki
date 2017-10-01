@@ -15,6 +15,6 @@ This project has the intention to show how to implement some of the most famous 
 ## Graphs
 
 # Books
-+ [Breath First Search (BFS) /Depth First Search (DFS)] (https://github.com/jorgemedra/Algorithms/wiki/Stable-Matching-Algorithm) 
++ [BFS/DFS (Breath First Search /Depth First Search)](https://github.com/jorgemedra/Algorithms/wiki/BFS-DFS-(Breath-First-Search---Depth-First-Search)) 
 
 + [Algorithm Design,  by Jon Kleinberg](https://github.com/jorgemedra/Documentation/blob/master/Algorithm%20Design%20by%20Jon%20Kleinberg%2C%20Eva%20Tardos.pdf)
