@@ -12,8 +12,8 @@
 ## Description
 
 This section talks about the tow menus:
-+ Bread First Search (BFS) and Depth First Search (DFS) for undirected graphs.
-+ Bread First Search (BFS) and Depth First Search (DFS) for directed.
++ Breadth First Search (BFS) and Depth First Search (DFS) for undirected graphs.
++ Breadth First Search (BFS) and Depth First Search (DFS) for directed.
 
 ![](https://github.com/jorgemedra/Algorithms/blob/master/docs/imgs/GraphMenu.png)
 
