@@ -37,7 +37,7 @@ The result of operation will be showed into the log section.
 
 # The Algorithm
 
-BFS and Bipartiteness validation
+## BFS and Bipartiteness validation
 
 This algorithm use the next structures:
 
@@ -48,10 +48,22 @@ This algorithm use the next structures:
 
 ```
 
-DFS
+## DFS
 
 
-DAG validation
+
+```
+
+```
+
+## DAG validation
+
+
+
+```
+
+```
+
 
 # References
 
