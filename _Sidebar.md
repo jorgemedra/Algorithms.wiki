@@ -5,4 +5,4 @@
 + [Priority Queue (Using Heap)](https://github.com/jorgemedra/Algorithms/wiki/Priority-Queue-(Using-Heap))
 
 ## Graphs
-+ [BFS/DFS (Breath First Search /Depth First Search)](https://github.com/jorgemedra/Algorithms/wiki/BFS-DFS-(Breath-First-Search---Depth-First-Search)) 
++ [BFS/DFS (Breadth First Search /Depth First Search)](https://github.com/jorgemedra/Algorithms/wiki/BFS-DFS-(Breath-First-Search---Depth-First-Search)) 
