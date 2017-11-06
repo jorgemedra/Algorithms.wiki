@@ -13,7 +13,7 @@ This project has the intention to show how to implement some of the most famous 
 + [Priority Queue (Using Heap)](https://github.com/jorgemedra/Algorithms/wiki/Priority-Queue-(Using-Heap))
 
 ## Graphs
-+ [BFS/DFS (Breath First Search /Depth First Search)](https://github.com/jorgemedra/Algorithms/wiki/BFS-DFS-(Breath-First-Search---Depth-First-Search)) 
++ [BFS/DFS (Breath First Search /Depth First Search)](https://github.com/jorgemedra/Algorithms/wiki/BFS-DFS-(Breadth-First-Search---Depth-First-Search))) 
 
 # Books
 + [Algorithm Design,  by Jon Kleinberg](https://github.com/jorgemedra/Documentation/blob/master/Algorithm%20Design%20by%20Jon%20Kleinberg%2C%20Eva%20Tardos.pdf)
