@@ -27,6 +27,7 @@ In any of both case (Directed or Undirected) you mus create nodes and connect ea
  
 + **Create**: Double Click into the canvas space. Onece the canvas space recived the double click a new node, indexed from cero (0), will be created.
 + **Connect**: To connect tow nodes, you must hold press the key *Shift* and make a single click over each of them nodes. If the Graph is directed, the sense of arrow will be the orden in which the nodes has been selected.
++ Each node can be drop at any place into the canvas.
 
 Once the Graph has been built, press the button **Build Tree** to execute the algorithm **BFS** or **DFS**. 
 
