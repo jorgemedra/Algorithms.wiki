@@ -88,7 +88,7 @@ This algorithm use the next structures:
 
     //For each node adjacent that the node has, check the if they are discovered, 
     //and check if the 
-    for(int i=0; i < adjNodes; i++) //O(v), v it's the number of edges which the node has
+    for(int i=0; i < adjNodes; i++) //O(e), where e it's the number of edges which the node has
     {
        //Get the Adjacent Node
        std::pair<int,int> adj = node->getAdjacentOut(i);
@@ -114,7 +114,7 @@ This algorithm use the next structures:
   }
 ```
 
-This algortihm has a runtime execution of **_O(|v| + |n|)_**. 
+This algortihm has a runtime execution of **_O(|e| + |n|)_**. 
 
 ## DFS
 
