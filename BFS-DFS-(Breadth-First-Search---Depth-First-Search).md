@@ -41,11 +41,55 @@ The result of operation will be showed into the log section.
 
 This algorithm use the next structures:
 
++ `queue<TNode*> levelQueue` This is the main queue that BFS uses in its algorithm. It is used to enqueue all the nodes that are discovered by layer.
 + `vector<bool> discovey` to check if a node has been discovered. Each index corresponds to node from the graph G.
 + `vector<int> parents` to set the parent to which each node is owned. Each index corresponds to node from the graph G and its value has the Id of the Node Parent for this node. For the root node its value is **-1**.
++ `vector<int> layerByNode` . This vector stores the Id of layer to which each node owned to.
++ `vector<bool> isOdd` is used to check the Bipartiteness property. If one node has been register as odd node, in its vector position, it has a `true` value.
 
-```
+``` c++
+//Initialize
+  levelQueue.push(G[root]); // Store the root node to the queue.
+  discovey[root] = true;    //The root node has been discovered.
+  parents[root] = -1;       //Root Node has no parent.
+  layerByNode[root] = 0;    //The main BFS Queue has the first element, from layer zero (root node).
+  isOdd[root] = true;       //The first node is Odd.
 
+  while(!levelQueue.empty()) // O(n)
+  {
+    //Take out the first item from the levelQueue
+    node = levelQueue.front();
+ 
+    //Create and add the discovered node to the resulting tree (T), setting the Id of the node parent
+    node' = node;
+    T[node] = node'; //Add the node to the tree, in its same index.
+
+    //For each node adjacent that the node has, check the if they are discovered, 
+    //and check if the 
+    for(int i=0; i < adjNodes; i++) //O(m), m its the number of nodes adjacents, it would be lesser or equal to n-1.
+    {
+       //Get the Adjacent Node
+       std::pair<int,int> adj = node->getAdjacentOut(i);
+
+       if(adj node hasn't been discovered)
+       {
+           parents[adj] = node; //link the adj node with the 
+           
+           levelQueue.push(G[adj]); //Add the nodo at the queue (Adding to one level upper)..
+           discovey[adj] = true; 
+
+           layerByNode[adj] = layerByNode[node] + 1; //The new child discovered has a upper level.
+           isOdd[adj] = !isOdd[node]; //The child must be the opposite of its parent (Odd or Even).
+       }
+       else
+       {
+          //Checking Bipartiteness property
+         if(isOdd[adj] == isOdd[node])
+         {
+            //The Graph G has not meet the Bipartiteness property
+         }
+       }
+  }
 ```
 
 ## DFS
