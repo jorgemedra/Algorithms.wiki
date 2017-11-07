@@ -35,6 +35,26 @@ Once the Graph has been built, press the button **Build Tree** to execute the al
 
 The result of operation will be showed into the log section.
 
+## The `TNode`
+
+The `TNode` is the class which represents each node of a graph **G** or tree **T** and consists of:
+
+
+```c++
+class TNode
+{
+    int _id;          //Id of the node
+    int _parent;      //Id of parent
+    std::vector<std::pair<int,int>> _adjsOut;  //A vector id and edge adjacentes that for output
+    std::vector<std::pair<int,int>> _adjsIn;   //A vector id and edge adjacentes that for input
+
+public:
+    //...
+};
+```
+
+For each node there are two vectors, `_adjsOut` and `_adjsIn`. They have the **ID** of each node and edge that connect it. Both of them (node and edge) are store by pair **pair<Node_ID,Edge_ID>**.
+
 # The Algorithm
 
 ## BFS and Bipartiteness validation
