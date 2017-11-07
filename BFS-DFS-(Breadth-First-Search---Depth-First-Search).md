@@ -53,7 +53,9 @@ public:
 };
 ```
 
-For each node there are two vectors, `_adjsOut` and `_adjsIn`. They have the **ID** of each node and edge that connect it. Both of them (node and edge) are store by pair **pair<Node_ID,Edge_ID>**.
+For each node there are two vectors, `_adjsOut` and `_adjsIn`. They have the **ID** of each node and edge that connect it. Both of them (node and edge) are store by pair **pair<Node_ID,Edge_ID>**. 
+
+In the case of `std::vector<std::pair<int,int>> _adjsOut` and undirected **BFS** , it is used in both ways (input and output).
 
 # The Algorithm
 
