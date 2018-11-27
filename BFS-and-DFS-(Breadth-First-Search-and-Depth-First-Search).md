@@ -5,7 +5,7 @@
 + graphwidget.h/cpp *A widget to draw and handle graphs*
 + gnode.h/cpp  *Has the code to draw a node into the graph widget.*
 + gedge.h/cpp  *Has the code to draw a edge into the graph widget.*
-+ tnode.h/cpp *Has the code to represent a Tree Node with its edge.*
++ graphs.h/cpp *Has the basic Graph structure that will be used into the algorithms.*
 + afirstsearch.h/cpp *Has the algorithms BFS, DFS, validation of Bipartiteness and validation of DAC.*
 
 
@@ -17,7 +17,7 @@ This section talks about the tow menus:
 
 ![](https://github.com/jorgemedra/Algorithms/blob/master/docs/imgs/GraphMenu.png)
 
-Both of them use the same files and algorithms to performe BFS and DFS (**afirstsearch.h/cpp**), the main difference is that for Undirected graph the algorithm BFS/DFS use the vector `_adjsOut` to store all the nodes that are adjeacentes to the it unlike for Directed Graphs that used a vector `_adjsOut` to store the reference of all nodes that are comed in and the vector `_adjsOut` to indicate all the nodes that are come out.
+Both of them use the same files and algorithms to perform BFS and DFS (**afirstsearch.h/cpp**), the main difference is that for Undirected graph the algorithm BFS/DFS use the vector `_adjsOut` to store all the nodes that are adyacentes to the it unlike for Directed Graphs that used a vector `_adjsIn` to store the reference of all nodes that are comed in and the vector `_adjsOut` to indicate all the nodes that are come out.
 
 ![](https://github.com/jorgemedra/Algorithms/blob/master/docs/imgs/GraphWindow.png)
 
