@@ -15,5 +15,8 @@ This project has the intention to show how to implement some of the most famous 
 ## Graphs
 + [BFS/DFS (Breath First Search /Depth First Search)](https://github.com/jorgemedra/Algorithms/wiki/BFS-and-DFS-(Breadth-First-Search-and-Depth-First-Search))
 
+## Sort Algorithms
++ [Algorithms to sort a vector](https://github.com/jorgemedra/Algorithms/wiki/Sort-Algorithms)
+
 # Books
 + [Algorithm Design,  by Jon Kleinberg](https://github.com/jorgemedra/Documentation/blob/master/Algorithm%20Design%20by%20Jon%20Kleinberg%2C%20Eva%20Tardos.pdf)
