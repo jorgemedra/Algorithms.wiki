@@ -33,7 +33,7 @@ This function requires the next arguments:
 + `sort::Algorithm algSort`: Reference to one of these available algorithms: *Gnome Sort*, *Insetion Sort*, *Selection Sort*, *Buble Sort*, *Merge Sort* and `Quick Sort`.
 + std::stringstream& steps. Reference to a `stringstream` that will be used to store the execution log.
 
-So, to sort some `vector` of data, it is neccesary to create an instance of the Algorithm which shall be used and send it through the `Sort` function  with its remain arguments:
+So, the basic sample to sort some `vector` requires to create an instance of the Algorithm which shall be used and send it through the `Sort` function  with its remain arguments:
 
 ```c++
 stringstream out;
