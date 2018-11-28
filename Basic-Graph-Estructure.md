@@ -6,7 +6,7 @@ All the Graphic Algorithms samples, except the the *Priority Queue* sample, use 
 
 ## The `Graph` class
 
-This class has two `map`s to handle the `Nodes` and `Edges`. The desicion to use maps was made to provide an access near to *O(1)* to each element and to have an access by key.
+This class has two `unorder_map`s to handle the `Nodes` and `Edges`. The desicion to use unorder_map was made to provide an access near to *O(1)* to each element and to have an access by key.
 
 This class provides the methods to:
 
