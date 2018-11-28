@@ -18,6 +18,7 @@ This section shows how were implemented the next sort algorithms:
 
 + Each class and method are contained under the `namespace sort`.
 + The file `sortalgorithms.h` provides several templates to implement each of the algorithms which are previously mentioned and trying to consider several data type which can be sorted.
++ In the case the `Merge`and `QuickSort`, the algorithm use two threads to divide the work.
 
 # Using Sort Algorithms
 
