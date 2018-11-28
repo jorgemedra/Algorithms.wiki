@@ -1,11 +1,11 @@
 This section shows how were implemented the next sort algorithms:
 
-+ Gnome
-+ Insertion
-+ Selection
-+ Buble
-+ Merge
-+ Quick
++ Gnome (*O(n^2)*)
++ Insertion (*O(n^2)*)
++ Selection (*O(n^2)*)
++ Buble (*O(n^2)*)
++ Merge (*O(n log(n))*)
++ Quick (*O(n log(n))*)
 
 # Files
 
