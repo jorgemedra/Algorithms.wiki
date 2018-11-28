@@ -1,7 +1,7 @@
 All the Graphic Algorithms samples, except the the *Priority Queue* sample, use the `Graph` structure which has three clases. This structure is founded onto the `graphs.h` file.
 
 
-[image of Classes UML>]![](https://github.com/jorgemedra/Algorithms/blob/master/docs/imgs/GraphStructure.png)
+![image of Classes UML>](https://github.com/jorgemedra/Algorithms/blob/master/docs/imgs/GraphStructure.png)
 
 
 ## The `Graph` class
